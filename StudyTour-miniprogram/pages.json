@@ -1,0 +1,36 @@
+{
+	"pages": [
+		{ "path": "pages/login/index",          "style": { "navigationStyle": "custom" } },
+		{ "path": "pages/home/index",           "style": { "navigationStyle": "custom" } },
+		{ "path": "pages/activity-detail/index","style": { "navigationStyle": "custom" } },
+		{ "path": "pages/study/index",          "style": { "navigationStyle": "custom" } },
+		{ "path": "pages/video-detail/index",   "style": { "navigationStyle": "custom" } },
+		{ "path": "pages/exam/index",           "style": { "navigationStyle": "custom" } },
+		{ "path": "pages/task/index",           "style": { "navigationStyle": "custom" } },
+		{ "path": "pages/profile/index",        "style": { "navigationStyle": "custom" } },
+		{ "path": "pages/profile/scores/index",     "style": { "navigationStyle": "custom" } },
+		{ "path": "pages/profile/tasks/index",      "style": { "navigationStyle": "custom" } },
+		{ "path": "pages/profile/wallet/index",     "style": { "navigationStyle": "custom" } },
+		{ "path": "pages/profile/activities/index", "style": { "navigationStyle": "custom" } },
+		{ "path": "pages/profile/settings/index",        "style": { "navigationStyle": "custom" } },
+		{ "path": "pages/profile/public-content/index", "style": { "navigationStyle": "custom" } }
+	],
+	"tabBar": {
+		"color": "#aaa",
+		"selectedColor": "#5B9CF6",
+		"backgroundColor": "#fff",
+		"borderStyle": "white",
+		"list": [
+			{ "pagePath": "pages/home/index",    "text": "首页", "iconPath": "static/icons/home.png",    "selectedIconPath": "static/icons/home-active.png" },
+			{ "pagePath": "pages/study/index",   "text": "研学", "iconPath": "static/icons/study.png",   "selectedIconPath": "static/icons/study-active.png" },
+			{ "pagePath": "pages/task/index",    "text": "任务", "iconPath": "static/icons/task.png",    "selectedIconPath": "static/icons/task-active.png" },
+			{ "pagePath": "pages/profile/index", "text": "我的", "iconPath": "static/icons/profile.png", "selectedIconPath": "static/icons/profile-active.png" }
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "研学小程序",
+		"navigationBarBackgroundColor": "#fff",
+		"backgroundColor": "#f5f6fa"
+	}
+}
